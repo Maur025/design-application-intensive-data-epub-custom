@@ -1,0 +1,2 @@
+La informática es la cultura popular. [...] La cultura popular siente desprecio por la historia. La cultura popular se centra en la identidad y en sentir que estás participando. No tiene nada que ver con la cooperación, el pasado o el futuro; está viviendo en el presente. Creo que lo mismo ocurre con la mayoría de las personas que escriben código por dinero. No tienen idea de dónde vino [su cultura].
+—Alan Kay, en entrevista para Dr Dobb's Journal (2012)
