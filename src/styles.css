@@ -1,0 +1,53 @@
+@font-face {
+	font-family: "MyFontText";
+	src: url("Literata_18pt-Regular.ttf");
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "MyFontText";
+	src: url("Literata_18pt-Bold.ttf");
+	font-weight: bold;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "MyFontText";
+	src: url("Literata_18pt-Italic.ttf");
+	font-weight: normal;
+	font-style: italic;
+}
+
+@font-face {
+	font-family: "MyFontCode";
+	src: url("JetBrainsMono-Regular.ttf");
+}
+
+body {
+	font-family: "MyFontText", serif;
+
+	color: #333333;
+	/* background-color: #f4ecd8; */
+
+	line-height: 1.6;
+
+	font-size: 1.15em;
+
+	margin: 0 auto;
+	max-width: 38em;
+	padding: 0.4em;
+
+	text-rendering: optimizeLegibility;
+}
+
+code,
+pre {
+	font-family: "MyFontCode", monospace;
+	background-color: rgba(0, 0, 0, 0.05);
+	font-size: 0.85em;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	white-space: pre-wrap;
+	word-break: break-all;
+}
